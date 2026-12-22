@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chunesh Sripalasetty</title><meta name="description" content="Architecture student. Projects, AI experiments, writing and CV."><link rel="canonical" href="https://chunesh.xyz/"><link rel="icon" href="favicon.svg"><meta name="theme-color" content="#ee1c25"><meta property="og:type" content="website"><meta property="og:title" content="Chunesh Sripalasetty"><meta property="og:description" content="Architecture student. Projects, AI experiments, writing and CV."><meta property="og:url" content="https://chunesh.xyz/"><meta property="og:image" content="https://chunesh.xyz/og.png"><meta name="twitter:card" content="summary_large_image"><link rel="preload" href="font/inter.woff2" as="font" type="font/woff2" crossorigin><style>
+@font-face{font-family:"Site";src:url(font/inter.woff2) format("woff2");font-weight:100 900;font-display:block}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#fff;color:#000;font:450 15px/1.35 "Site","Helvetica Neue",Helvetica,Arial,sans-serif;font-optical-sizing:auto;--red:#ee1c25;--gap:clamp(12px,1.6vw,28px);--m:clamp(16px,2.4vw,44px);--big:min(14.2vw,260px)}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-decoration-thickness:.07em;text-underline-offset:.16em}
+img{display:block;width:100%;height:auto}
+ul{list-style:none;padding:0}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:8px;background:#fff;z-index:9;padding:8px}
+.pad{padding-left:var(--m);padding-right:var(--m)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--gap)}
+.grid>.r{border-top:2px solid;padding-top:10px}
+.big{font-weight:700;font-size:var(--big);line-height:.86;letter-spacing:-.058em;margin-left:-.05em}
+.red{background:var(--red)}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:56px;padding-top:var(--m);padding-bottom:var(--m)}
+.hero .big{font-size:min(18.7vw,34svh)}
+.white{color:#fff}
+.hero .big span{display:block}
+.half{grid-column:span 2}
+.sub2{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--gap)}
+/* work */
+#work{padding-top:var(--m)}
+.names h2{font-size:15px;display:grid;grid-template-columns:1fr 1fr;column-gap:var(--gap);margin-bottom:clamp(14px,1.6vw,24px);border-top:2px solid;padding-top:10px}
+.names h2 span{font-weight:450}
+.names #academic{margin-top:clamp(36px,4vw,64px);scroll-margin-top:28vw}
+.names{grid-column:span 2}
+.names button{display:block;font:inherit;font-weight:700;font-size:min(4.1vw,76px);line-height:1.04;letter-spacing:-.055em;margin-left:-.05em;padding:0;border:0;background:none;color:inherit;cursor:pointer;text-align:left;white-space:nowrap}
+.names button[aria-pressed=true]{color:var(--red)}
+.show{grid-column:span 2;position:sticky;top:var(--m);align-self:start;border-top:2px solid;padding-top:12px}
+.show .pic{aspect-ratio:3/2;background:#eee}
+.show img{height:100%;object-fit:cover}
+.show .sub2{margin-top:12px;min-height:4.05em}
+.sec{padding-top:clamp(96px,12vw,200px)}
+/* AI specimen */
+.spec{margin-top:clamp(20px,3vw,48px)}
+.spec li{display:flex;align-items:baseline;gap:.4em 1.2em;flex-wrap:wrap;margin-bottom:clamp(14px,1.6vw,26px)}
+.spec b{font-size:min(9.6vw,176px);line-height:.98;letter-spacing:-.05em;margin-left:-.05em}
+.spec span{max-width:17em}
+/* lists */
+.list{grid-column:2/-1}
+.list h3{font-size:15px;font-weight:700;border-top:2px solid;padding:10px 0 22px}
+.list ul{margin-bottom:56px}
+.list li{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--gap);padding-bottom:14px}
+.list li>:first-child{font-weight:700}
+.h{font-size:clamp(30px,3.6vw,60px);font-weight:700;letter-spacing:-.045em;line-height:.95}
+.contact{margin-top:clamp(96px,12vw,200px);min-height:76svh;display:flex;flex-direction:column;justify-content:space-between;gap:64px;padding-top:var(--m);padding-bottom:var(--m);overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media(max-width:760px){
+ .grid.top>.r{grid-column:span 2;margin-bottom:22px}
+ .half{grid-column:1/-1}.hero .half+.half{margin-top:26px}
+ .list,.sec .h,.names,.show{grid-column:1/-1}
+ .names button{font-size:min(8.3vw,52px);padding:.04em 0}.show{order:-1;top:0;background:#fff;z-index:1;padding-bottom:16px}.names #academic{scroll-margin-top:356px}
+ .sec .h{margin-bottom:36px}
+ .spec b{font-size:12.4vw}
+ .list li{grid-template-columns:1fr;padding-bottom:18px}
+}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" tabindex="-1" style="outline:0">
+<div id="home">
+<header class="hero red pad" id="top">
+ <div class="grid top">
+  <p class="r">Architecture student,<br>Lovely Professional University,<br>2022 to 2027.</p>
+  <p class="r half">Designs from the conditions of a place, and builds AI tools for architects.</p>
+  <nav class="r" aria-label="Main"><a href="#work">Work</a><br><a href="#ai">AI experiments</a><br><a href="#cv">CV</a><br><a href="#contact">Contact</a></nav>
+ </div>
+ <h1 class="big"><span>Chunesh</span><span class="white">Sripalasetty</span></h1>
+ <div class="grid">
+  <div class="half r sub2"><p><a href="#work">Professional work</a></p><p><a href="#academic">Academic work</a></p></div>
+  <div class="half r sub2"><p><a href="https://www.linkedin.com/in/chunesh/" target="_blank" rel="noopener">LinkedIn</a><br><a href="mailto:hello@chunesh.xyz">Email</a></p><p>chunesh.xyz</p></div>
+ </div>
+</header>
+<section class="pad" id="work" aria-label="Work">
+ <div class="grid wk"><div class="names">
+  <h2 class="r">Professional<span>Studio Chintala, 2026</span></h2><div id="pro"></div>
+  <h2 class="r" id="academic">Academic<span>Lovely Professional University</span></h2><div id="aca"></div>
+ </div><div class="show"><div class="pic"><img alt=""></div><div class="sub2" aria-live="polite"><p></p><p></p></div></div></div>
+</section>
+<section class="pad sec" id="ai">
+ <div class="grid"><h2 class="r half" style="font-size:15px">AI experiments</h2><p class="r half">The heavier the name, the further along it is.</p></div>
+ <ul class="spec">
+  <li><b style="font-weight:200">Rhino and Revit</b><span>Language models connected directly to modelling software. Experiment.</span></li>
+  <li><b style="font-weight:400">Façade Solar</b><span>A tool for studying sun on building façades. Prototype.</span></li>
+  <li><b style="font-weight:600"><a href="https://clucy.csdv.in" target="_blank" rel="noopener">Clucy</a></b><span>An AI design partner for architects. In development.</span></li>
+  <li><b style="font-weight:850"><a href="https://gendo.ai/resources/gendo48-gallery/chunesh-sripalasetty" target="_blank" rel="noopener">The Ground</a></b><span>Entry to GENDO48. Honourable mention.</span></li>
+ </ul>
+</section>
+<section class="pad sec grid" id="cv"><h2 class="h">CV</h2><div class="list">
+ <h3>Experience</h3><ul>
+  <li><span>Studio Chintala</span><span>Architectural intern, Bengaluru</span><span>Aug to Dec 2026</span></li>
+  <li><span>NASA India</span><span>Unit Secretary, National Association of Students of Architecture</span><span>Until 2025</span></li>
+  <li><span>SVASA Architects</span><span>Summer intern</span><span>2024</span></li>
+  <li><span>Laurie Baker Centre</span><span>Trainee, vernacular construction</span><span>2023</span></li></ul>
+ <h3>Education</h3><ul>
+  <li><span>Lovely Professional University</span><span>Bachelor of Architecture</span><span>2022 to 2027</span></li>
+  <li><span>Kazan Federal University</span><span>Summer university. First prize, student welfare building and sports complex</span><span>2026</span></li>
+  <li><span>Ural Federal University</span><span>Summer university</span><span>2025</span></li></ul>
+ <h3>Writing</h3><ul>
+  <li><span>Architectural Icons and Their Cultural Imprints</span><span>Book, ISBN 978-93-90342-70-9</span><span>Contributor</span></li>
+  <li><span>Enhancing Energy Efficiency and Occupant Comfort in Vijayawada</span><span>Research paper</span><span>Author</span></li>
+  <li><span>Space. Mind. Intelligence.</span><span>Handbook</span><span>Author</span></li>
+  <li><span>Why People Stay</span><span>Handbook</span><span>Author</span></li></ul>
+ <h3>Skills</h3><ul>
+  <li><span>Design</span><span>Rhino, Grasshopper, Revit, AutoCAD, Photoshop, InDesign</span><span>D5 Render, Twinmotion, Enscape, ComfyUI</span></li>
+  <li><span>Simulation</span><span>Ladybug, Honeybee, DesignBuilder</span><span></span></li>
+  <li><span>Languages</span><span>Telugu, Hindi, English, Spanish</span><span></span></li></ul>
+</div></section>
+<section class="contact red pad" id="contact">
+ <div class="grid"><h2 class="r half" style="font-size:15px">Contact</h2><p class="r half"><a href="mailto:hello@chunesh.xyz">hello@chunesh.xyz</a><br><a href="https://www.linkedin.com/in/chunesh/" target="_blank" rel="noopener">linkedin.com/in/chunesh</a></p></div>
+ <p class="big"><a class="white" href="mailto:hello@chunesh.xyz">Write to me</a></p>
+</section>
+</div>
+</main><script>
+const IMG={gmr:'img/gmr.jpg',retail:'img/retail.jpg',msme:'img/msme.jpg',river:'img/river.jpg',harsha:'img/harsha.jpg',sangamam:'img/sangamam.jpg',house:'img/house.jpg',district:'img/district.jpg',net:'img/net.jpg',kashi:'img/kashi.jpg',aroha:'img/aroha.jpg'};
+const P=[
+['gmr','GMR Edu City','A walkable campus for an aviation institute','Concept, master planning, visualisation','Bhogapuram, Visakhapatnam','136 acres, concept masterplan','Aerial view of curved buildings and gardens on a campus'],
+['retail','Amaravati Retail Centre','A shopping street around an open courtyard','Documentation, detailing, construction drawings','Amaravati, Andhra Pradesh','Concept and construction drawings','Pavilion with a wide timber roof and a circular opening, at dusk'],
+['msme','MSME Expo','An exhibition hall lit by its stalls','Concept, BIM, visualisation, site coordination','Visakhapatnam, Andhra Pradesh','15,000 sq ft, built','Glowing white exhibition stalls in a dark hall'],
+['river','Amaravati Riverfront','A connected riverfront along the Krishna','Research, concept, spatial planning, visualisation','Amaravati, Andhra Pradesh','27 km, vision','Curved white walkway over a river'],
+['harsha','Harsha Electronics','An electronics showroom as a social place','Research, concept, façade, visualisation','Basaveshwara Nagar, Bengaluru','Concept design','Glass showroom building with a planted roof terrace'],
+['sangamam','Amaravati Sangamam','A library, cultural centre and auditorium','Research, concept, BIM, visualisation','Amaravati, Andhra Pradesh','Concept masterplan','Aerial view of a cultural campus at sunrise'],
+['house','Georgia Residence','Interiors and landscape for a private home','Concept design, visualisation','Canton, Georgia, USA','Under construction','Two-storey house in a planted garden'],
+['district','District I','A workspace and stage for innovators','Concept, diagrams, visualisation','Bengaluru, Karnataka','60,000 sq ft, concept design','People at a talk on wide timber steps in an open office'],
+['net','Net Zero','A net zero cabin for Punjab','Individual project','Ludhiana climate, Punjab','25 sq m','Small cabin wrapped in a perforated terracotta-coloured screen'],
+['kashi','Kashi','A ropeway station over a street in Varanasi','Group project','Luxa Road, Varanasi','1,384 sq m','Cable cars passing over a street towards a bridge-like station'],
+['aroha','Aroha Siddhi','A riverfront that cleans the Yamuna','Group project, G Sen Trophy entry','Yamuna riverfront, Mathura','50 acres','Aerial view of a riverfront with a ring bridge to an island']
+];
+const $=s=>document.querySelector(s);
+const li=a=>a.map(p=>`<button type="button" data-id="${p[0]}">${p[1]}</button>`).join('');
+$('#pro').innerHTML=li(P.slice(0,8));$('#aca').innerHTML=li(P.slice(8));
+function pick(id){
+ const p=P.find(p=>p[0]===id),c=document.querySelectorAll('.show p');
+ document.querySelectorAll('.names button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===id));
+ $('.show img').src=IMG[id];$('.show img').alt=p[6];
+ c[0].innerHTML=p[2]+'<br>'+(P.indexOf(p)<8?'Role: '+(p[3].startsWith('BIM')?p[3]:p[3][0].toLowerCase()+p[3].slice(1)):p[3]);c[1].innerHTML=p[4]+'<br>'+p[5]+'<br>'+(id==='msme'?'Photograph':'Render');
+}
+document.querySelectorAll('.names button').forEach(e=>{const f=()=>pick(e.dataset.id);e.addEventListener('click',f);e.addEventListener('focus',f);e.addEventListener('pointerenter',v=>v.pointerType==='mouse'&&f())});
+const at=()=>location.hash==='#academic'&&pick('net');addEventListener('hashchange',at);
+pick(P[0][0]);at();
+addEventListener('load',()=>Object.values(IMG).forEach(u=>{new Image().src=u}));
+</script></body></html>
